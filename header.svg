@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="180" viewBox="0 0 960 180" role="img" aria-label="신민철 · Backend Developer">
+<defs>
+<linearGradient id="signal" gradientUnits="userSpaceOnUse" x1="398" x2="960"><stop stop-color="#eb582d"/><stop offset=".52" stop-color="#ff8546"/><stop offset="1" stop-color="#ffda88"/></linearGradient>
+<clipPath id="edge"><rect width="960" height="180" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="960" height="180" fill="#14171c"/>
+<g stroke="url(#signal)" stroke-width="3" stroke-dasharray="3 4" opacity=".65">
+<path d="M398.0 150l.01 19"/>
+<path d="M405.2 145l.01 24"/>
+<path d="M412.4 131l.01 38"/>
+<path d="M419.6 129l.01 40"/>
+<path d="M426.8 134l.01 35"/>
+<path d="M434.0 133l.01 36"/>
+<path d="M441.2 133l.01 36"/>
+<path d="M448.4 125l.01 44"/>
+<path d="M455.6 134l.01 35"/>
+<path d="M462.8 144l.01 25"/>
+<path d="M470.0 149l.01 20"/>
+<path d="M477.2 150l.01 19"/>
+<path d="M484.4 142l.01 27"/>
+<path d="M491.6 151l.01 18"/>
+<path d="M498.8 153l.01 16"/>
+<path d="M506.0 149l.01 20"/>
+<path d="M513.2 141l.01 28"/>
+<path d="M520.4 127l.01 42"/>
+<path d="M527.6 131l.01 38"/>
+<path d="M534.8 128l.01 41"/>
+<path d="M542.0 124l.01 45"/>
+<path d="M549.2 116l.01 53"/>
+<path d="M556.4 110l.01 59"/>
+<path d="M563.6 121l.01 48"/>
+<path d="M570.8 124l.01 45"/>
+<path d="M578.0 126l.01 43"/>
+<path d="M585.2 121l.01 48"/>
+<path d="M592.4 121l.01 48"/>
+<path d="M599.6 132l.01 37"/>
+<path d="M606.8 133l.01 36"/>
+<path d="M614.0 132l.01 37"/>
+<path d="M621.2 122l.01 47"/>
+<path d="M628.4 121l.01 48"/>
+<path d="M635.6 126l.01 43"/>
+<path d="M642.8 123l.01 46"/>
+<path d="M650.0 119l.01 50"/>
+<path d="M657.2 106l.01 63"/>
+<path d="M664.4 108l.01 61"/>
+<path d="M671.6 110l.01 59"/>
+<path d="M678.8 107l.01 62"/>
+<path d="M686.0 101l.01 68"/>
+<path d="M693.2 89l.01 80"/>
+<path d="M700.4 95l.01 74"/>
+<path d="M707.6 96l.01 73"/>
+<path d="M714.8 95l.01 74"/>
+<path d="M722.0 89l.01 80"/>
+<path d="M729.2 79l.01 90"/>
+<path d="M736.4 87l.01 82"/>
+<path d="M743.6 86l.01 83"/>
+<path d="M750.8 83l.01 86"/>
+<path d="M758.0 73l.01 96"/>
+<path d="M765.2 63l.01 106"/>
+<path d="M772.4 67l.01 102"/>
+<path d="M779.6 64l.01 105"/>
+<path d="M786.8 59l.01 110"/>
+<path d="M794.0 49l.01 120"/>
+<path d="M801.2 47l.01 122"/>
+<path d="M808.4 58l.01 111"/>
+<path d="M815.6 62l.01 107"/>
+<path d="M822.8 67l.01 102"/>
+<path d="M830.0 66l.01 103"/>
+<path d="M837.2 76l.01 93"/>
+<path d="M844.4 91l.01 78"/>
+<path d="M851.6 98l.01 71"/>
+<path d="M858.8 101l.01 68"/>
+<path d="M866.0 94l.01 75"/>
+<path d="M873.2 100l.01 69"/>
+<path d="M880.4 104l.01 65"/>
+<path d="M887.6 101l.01 68"/>
+<path d="M894.8 95l.01 74"/>
+<path d="M902.0 81l.01 88"/>
+<path d="M909.2 85l.01 84"/>
+<path d="M916.4 85l.01 84"/>
+<path d="M923.6 83l.01 86"/>
+<path d="M930.8 78l.01 91"/>
+<path d="M938.0 71l.01 98"/>
+<path d="M945.2 81l.01 88"/>
+<path d="M952.4 85l.01 84"/>
+<path d="M959.6 87l.01 82"/></g>
+<path d="M398.0 143 L405.2 138 L412.4 124 L419.6 122 L426.8 127 L434.0 126 L441.2 126 L448.4 118 L455.6 127 L462.8 137 L470.0 142 L477.2 143 L484.4 135 L491.6 144 L498.8 146 L506.0 142 L513.2 134 L520.4 120 L527.6 124 L534.8 121 L542.0 117 L549.2 109 L556.4 103 L563.6 114 L570.8 117 L578.0 119 L585.2 114 L592.4 114 L599.6 125 L606.8 126 L614.0 125 L621.2 115 L628.4 114 L635.6 119 L642.8 116 L650.0 112 L657.2 99 L664.4 101 L671.6 103 L678.8 100 L686.0 94 L693.2 82 L700.4 88 L707.6 89 L714.8 88 L722.0 82 L729.2 72 L736.4 80 L743.6 79 L750.8 76 L758.0 66 L765.2 56 L772.4 60 L779.6 57 L786.8 52 L794.0 42 L801.2 40 L808.4 51 L815.6 55 L822.8 60 L830.0 59 L837.2 69 L844.4 84 L851.6 91 L858.8 94 L866.0 87 L873.2 93 L880.4 97 L887.6 94 L894.8 88 L902.0 74 L909.2 78 L916.4 78 L923.6 76 L930.8 71 L938.0 64 L945.2 74 L952.4 78 L959.6 80" stroke="url(#signal)" stroke-linejoin="round" fill="none" stroke-width="3"/>
+<text x="43" y="89" fill="#fafafa" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-weight="700" font-size="50" letter-spacing="-2">신민철</text>
+<text x="46" y="131" fill="#fba062" font-family="Arial,sans-serif" font-weight="600" font-size="23" letter-spacing=".2">Backend Developer</text>
+</g>
+</svg>
