@@ -2,8 +2,7 @@
 
 **[백엔드 포트폴리오 ↗](https://mincheolshin.github.io/portfolio/)**　·　[alscjf1159@naver.com](mailto:alscjf1159@naver.com)
 
-Java와 Spring으로 에너지 관리 시스템을 개발했습니다.<br>
-계측 데이터를 분·시간·일·월 단위로 집계하고, 기간별 사용량을 조회하는 REST API와 대시보드를 만들었습니다.
+Java와 Spring을 기반으로 에너지 관리 시스템을 개발하고 운영했습니다.
 
 - **SQL Server**　테이블·인덱스 설계, 저장 프로시저 작성, 조회 쿼리 튜닝
 - **Frontend**　HTML, CSS, JavaScript, JSP, Vue.js, React를 활용한 웹 화면 개발
